@@ -5,6 +5,7 @@
 [![reward](https://make.fun/badge/desk-spec-rego-20261211/ifulchina-ops/desk-spec-rego-entry-1211/reward.svg)](https://make.fun/c/desk-spec-rego-20261211)
 
 Bounty: https://make.fun/c/desk-spec-rego-20261211
+Bounty page: https://make.fun/bounty/desk-spec-rego-20261211
 
 This repository is the entry for the spec-rego desk round on make.fun. It holds one file, `DESK.json`, naming the campaign:
 
